@@ -1,0 +1,6 @@
+{
+  "name": "SOLARIX",
+  "description": "AI-Powered Solar Flare Intelligence & Forecasting Platform using Soft/Hard X-Ray analytics, machine learning model trainings, and explainable AI insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
